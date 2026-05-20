@@ -11,4 +11,4 @@ require mathlib from git
 
 @[default_target]
 lean_lib «Transputation» where
-  globs := #[.submodulesAndSelf `Transputation]
+  globs := #[.andSubmodules `Transputation]
