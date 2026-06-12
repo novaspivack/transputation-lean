@@ -8,10 +8,11 @@ This repository is part of the **Reflexive Reality** research program by [Nova S
 **What this formalizes:** Papers 76–77 of the NEMS suite (formal theory of transputation; DSAC as a realization of transputation).
 
 | Link | Description |
-|------|-------------|
+|---|---|
 | [Research page](https://www.novaspivack.com/research/) | Full index of all papers, programs, and Lean archives |
-| [Full abstracts](https://novaspivack.github.io/research/abstracts/#nems-76) | Complete abstract for this library's papers |
+| [Full abstracts](https://novaspivack.github.io/research/abstracts/#nems-76) | Complete abstracts for Papers 76–77 |
 | [Zenodo program hub](https://doi.org/10.5281/zenodo.19429270) | Citable DOI hub for the NEMS program |
+| [Complete GTE Framework](https://doi.org/10.5281/zenodo.20560550) | Paper 48 — connects transputation to the UGP Physics program |
 
 All results are machine-checked in Lean 4 with a zero-sorry policy on proof targets.
 See [MANIFEST.md](MANIFEST.md) for the sorry audit (if present).

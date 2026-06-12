@@ -4,7 +4,7 @@
 **Mathlib:** v4.29.1 (via `lakefile.lean`)  
 **Build:** `lake build` from this directory  
 **Root import:** `Transputation.lean`  
-**Last verified:** 2026-03-22 — matches `lean-toolchain` and Mathlib pin.
+**Last verified:** 2026-06-11 — matches `lean-toolchain` and Mathlib pin.
 
 **Program:** NEMS Suite  
 **Papers:** 76, 77  
